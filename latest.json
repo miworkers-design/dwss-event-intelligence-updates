@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.6",
   "name": "DWSS Event Intelligence",
   "url": "https://github.com/miworkers-design/dwss-event-intelligence/releases/latest",
-  "notes": "Login screen removed. The menu bar follows the sidebar. About page added."
+  "notes": "Forms are in the sidebar and the gray Forms menu. Every DJ form can be rewritten."
 }
