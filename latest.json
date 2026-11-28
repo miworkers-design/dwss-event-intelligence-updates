@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "name": "DWSS Event Intelligence",
   "url": "https://github.com/miworkers-design/dwss-event-intelligence/releases/latest",
-  "notes": "Client quotes, questionnaires, Google Calendar, booth packet, search, one-click paid, and website sign-in."
+  "notes": "Phone portal, emailed quote, signature, set list, website pull, Tonight, gear, add-ons, payments, open Saturdays, and automatic backup."
 }
