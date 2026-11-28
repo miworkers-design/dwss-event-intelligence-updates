@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "name": "DWSS Event Intelligence",
   "url": "https://github.com/miworkers-design/dwss-event-intelligence/releases/latest",
-  "notes": "Event files, a date book that blocks double booking, quotes, day-of packets, follow-ups, and MCP for Grok and Claude."
+  "notes": "Client quotes, questionnaires, Google Calendar, booth packet, search, one-click paid, and website sign-in."
 }
