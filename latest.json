@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "name": "DWSS Event Intelligence",
   "url": "https://github.com/miworkers-design/dwss-event-intelligence/releases/latest",
-  "installer": "https://github.com/miworkers-design/dwss-event-intelligence-updates/releases/download/v1.3.0/DWSS.Event.Intelligence.Setup.1.3.0.exe",
-  "notes": "Ready score, last price charged, timeline, and both invoices on the client page."
+  "installer": "https://github.com/miworkers-design/dwss-event-intelligence-updates/releases/download/v1.4.0/DWSS.Event.Intelligence.Setup.1.4.0.exe",
+  "notes": "Run sheet, copied timelines, price range, and ready-list buttons."
 }
