@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "DWSS Event Intelligence",
   "url": "https://github.com/miworkers-design/dwss-event-intelligence/releases/latest",
-  "installer": "https://github.com/miworkers-design/dwss-event-intelligence-updates/releases/download/v1.1.0/DWSS.Event.Intelligence.Setup.1.1.0.exe",
-  "notes": "Tonight, the set list, payments, website pull, and updates that install themselves."
+  "installer": "https://github.com/miworkers-design/dwss-event-intelligence-updates/releases/download/v1.2.0/DWSS.Event.Intelligence.Setup.1.2.0.exe",
+  "notes": "Client page, deposit, safer pull, and the song crate."
 }
