@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "name": "DWSS Event Intelligence",
   "url": "https://github.com/miworkers-design/dwss-event-intelligence/releases/latest",
-  "notes": "Forms are in the sidebar and the gray Forms menu. Every DJ form can be rewritten."
+  "notes": "Event files, a date book that blocks double booking, quotes, day-of packets, follow-ups, and MCP for Grok and Claude."
 }
