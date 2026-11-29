@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "name": "DWSS Event Intelligence",
   "url": "https://github.com/miworkers-design/dwss-event-intelligence/releases/latest",
-  "installer": "https://github.com/miworkers-design/dwss-event-intelligence-updates/releases/download/v1.4.0/DWSS.Event.Intelligence.Setup.1.4.0.exe",
-  "notes": "Run sheet, copied timelines, price range, and ready-list buttons."
+  "installer": "https://github.com/miworkers-design/dwss-event-intelligence-updates/releases/download/v1.5.0/DWSS.Event.Intelligence.Setup.1.5.0.exe",
+  "notes": "Year figures on the first screen, an event record, and a client proposal."
 }
